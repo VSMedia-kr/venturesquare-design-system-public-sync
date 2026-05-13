@@ -54,18 +54,25 @@ Avoid generic AI purple/blue gradients, neon glows, random decorative colors, an
 - Korean headline line height: 120–130%
 - Use tabular figures or bold numeric emphasis for KPIs.
 
-## Logo lock: mandatory
+## Logo lock and variant selection: mandatory
 
-The VentureSquare logo is a fixed brand asset. It must not be recreated, approximated, or modified.
+The VentureSquare logo is a fixed brand asset. It must not be recreated, approximated, or modified. Select the correct approved logo variant for the background and production context.
 
 Use only approved assets in `assets/venturesquare-logo/`:
 
-- `official-logo-full-color.jpg`
-- `official-logo-full-black.jpg`
-- `official-logo-full-main-alt.jpg`
-- `official-symbol-main.jpg`
-- `official-symbol-black.jpg`
-- if available, vector originals such as `[벤처스퀘어]Logo.ai` and `벤처스퀘어_Logo.svg`
+- `official-logo-full-color.jpg` — primary full-color lockup for white/light backgrounds. Use this by default on white, light gray, or very pale neutral backgrounds.
+- `official-logo-full-black.jpg` — monochrome black lockup for black-and-white printing, fax/scans, low-color documents, or when color output is not guaranteed. Use on white/light backgrounds only.
+- `official-logo-full-main-alt.jpg` — owner-supplied alternate full lockup. Use only when the layout specifically needs that approved alternate; do not treat it as a source for cropping or recoloring.
+- `official-symbol-main.jpg` — primary color symbol-only mark for compact spaces on white/light backgrounds. Use when the full wordmark would be too small, but the brand context is already clear.
+- `official-symbol-black.jpg` — monochrome symbol-only mark for black-and-white or one-color use on white/light backgrounds.
+- if available, vector originals such as `[벤처스퀘어]Logo.ai` and `벤처스퀘어_Logo.svg` — preferred for production artwork when exact rendering is required.
+
+Variant selection rules:
+- **White/light background**: use `official-logo-full-color.jpg`; use `official-symbol-main.jpg` only for compact UI/icon placement.
+- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use an approved white/reversed logo asset if it exists. If no approved white/reversed asset is bundled, ask for it; do **not** create one by recoloring.
+- **Black-and-white / grayscale / low-color output**: use `official-logo-full-black.jpg` or `official-symbol-black.jpg` on white/light backgrounds.
+- **Photo or busy image background**: do not place the logo directly. Put it on a solid brand-safe backing panel first: White for full-color/black variants, or Brand Black/Deep Navy only with an approved white/reversed variant.
+- **Small sizes**: prefer the symbol-only approved asset when the full wordmark would fall below the minimum readable size.
 
 Hard rules:
 - Do **not** recolor, gradient-map, trace, redraw, crop, mask, or approximate the logo with text/CSS/vector shapes.
@@ -74,7 +81,7 @@ Hard rules:
 - Do **not** add shadows, outlines, glow, tilt, patterns, or watermark effects.
 - Do **not** use the logo as a decorative background or repeated motif.
 - Keep clear space around the logo at least 1/2 of the symbol width.
-- If the correct variant is missing, ask for an approved asset instead of generating one.
+- If the correct variant for the background is missing, ask for an approved asset instead of generating one.
 
 ## PPT / slide pattern
 
