@@ -1,7 +1,10 @@
 # VentureSquare Design System
 
+Public AgentSkill for applying VentureSquare official brand/design rules.
+
 벤처스퀘어 공식 디자인 시스템 공개 문서입니다.
 
+- AgentSkill: [SKILL.md](./SKILL.md)
 - Design guide: [VS_DESIGN_SYSTEM.md](./VS_DESIGN_SYSTEM.md)
 - Official logo assets: [`assets/venturesquare-logo/`](./assets/venturesquare-logo/)
 
