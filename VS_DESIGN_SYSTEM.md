@@ -463,11 +463,11 @@ PPT 회사소개서 템플릿은 다음 5가지 슬라이드 타입으로 구성
 
 공개용 디자인 시스템에는 슬라이드·웹사이트·문서 디자인 방향을 빠르게 이해할 수 있도록 GPT-image2로 생성한 가상 화면 캡처 예시를 포함합니다. 이 이미지는 실제 운영 자료가 아니라 공개 가능한 mock screenshot이며, 색상·여백·로고 배치·표/카드 밀도 참고용입니다.
 
-> 로고는 이미지 생성 모델이 재생성하지 않고, 승인된 SVG 또는 배경 없는 투명 PNG 자산만 후처리로 배치해야 합니다.
+> 로고는 이미지 생성 모델이 재생성하지 않고, 승인된 SVG 또는 배경 없는 투명 PNG 자산만 후처리로 배치해야 하며, 로고 뒤에 별도 흰 박스/패널을 만들지 않습니다.
 
 | 예시 | 파일 | 용도 |
 |---|---|---|
-| 발표 표지 | `assets/template-screenshots/slide-cover-template.png` | Brand Black 배경, Main Blue 하단 띠, SVG/투명 PNG 로고 패널 |
+| 발표 표지 | `assets/template-screenshots/slide-cover-template.png` | Brand Black 배경, Main Blue 하단 띠, 밝은 배경 위 직접 배치한 SVG/투명 PNG 로고 |
 | 본문 슬라이드 | `assets/template-screenshots/slide-content-template.png` | Main Blue 헤더, White 캔버스, 표/다이어그램 |
 | 웹 랜딩 | `assets/template-screenshots/website-landing-template.png` | 좌측 정렬 에디토리얼 히어로, 대시보드 프리뷰 |
 | 리포트 문서 | `assets/template-screenshots/report-document-template.png` | KPI 카드, 표, 푸터가 있는 공개 보고서 스타일 |

@@ -121,7 +121,7 @@ GPT-image2-generated virtual template screenshots are included under `assets/tem
 - Public website landing page: `assets/template-screenshots/website-landing-template.png`
 - Report/document page: `assets/template-screenshots/report-document-template.png`
 
-Important: screenshots use an official SVG-derived transparent PNG logo pasted after layout generation. Do not ask image models to redraw or approximate the logo.
+Important: screenshots use an official SVG-derived transparent PNG logo pasted directly onto a light background after layout generation, with no backing box. Do not ask image models to redraw or approximate the logo.
 
 ## Review checklist
 

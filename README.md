@@ -31,7 +31,7 @@ Approved current assets:
 
 ## Template screenshots
 
-These GPT-image2-generated public-safe mock screenshots show recommended layout direction. Official logo assets are added after generation using SVG or transparent-background PNG only; image models must not redraw logos.
+These GPT-image2-generated public-safe mock screenshots show recommended layout direction. Official logo assets are added after generation using SVG or transparent-background PNG only, without a backing box; image models must not redraw logos.
 
 ![Presentation cover template](./assets/template-screenshots/slide-cover-template.png)
 
