@@ -58,12 +58,34 @@ Avoid generic AI purple/blue gradients, neon glows, random decorative colors, an
 
 The VentureSquare logo is a fixed brand asset. It must not be recreated, approximated, or modified. Select the correct approved logo variant for the background and production context.
 
-Use only approved logo assets in `assets/venturesquare-logo/` that are either SVG or transparent-background PNG.
+Use only approved logo assets that are either SVG or transparent-background PNG. VentureSquare may have multiple approved variants; select the correct one by background, color mode, language, and layout—not by convenience.
 
 - `벤처스퀘어_Logo.svg` — primary vector logo source for production artwork and web use. Prefer this wherever SVG is supported.
 - `official-logo-full-color-transparent.png` — transparent PNG rendering from the approved SVG for contexts where SVG cannot be embedded.
 - `[벤처스퀘어]Logo.ai` — vector original/archive source when exact production artwork is required.
 - `.jpg` logo files, if present as legacy references, are not approved for final placement because they include backgrounds or raster artifacts. Do not use them in templates, screenshots, web UI, or production output.
+
+
+Logo variant decision table — choose by context, never by convenience:
+- **Color mode first**
+  - Full-color/light-background logo: use only on white, off-white, light gray, or very pale neutral backgrounds.
+  - Full-color/dark-background logo: use on Brand Black, Deep Navy, Main Blue, dark gradients, and dark photo overlays only when the approved dark-background variant exists.
+  - Black/monochrome logo: use only for black-and-white printing, grayscale documents, fax/scans, newspaper/low-color output, or deliberate monochrome layouts. Do not use it in normal color templates just because it is available.
+- **Language/lockup second**
+  - Korean logo: use for Korean-first company materials, domestic reports, Korean PPTs, government/public-sector documents, and Korean web pages.
+  - English two-line logo: use when vertical height is available and the design needs the formal English lockup. Good for cover pages, profile pages, and stacked brand blocks.
+  - English one-line logo: use for narrow headers, website nav bars, footers, partner strips, and horizontal co-branding rows.
+  - Symbol-under-logo / stacked lockup (Korean or English): use for centered cover marks, poster-like layouts, square-ish brand blocks, or when a vertical brand signature is intentionally needed. Do not use it in tight nav/header spaces.
+- **Symbol-only third**
+  - Color symbol: use for icons, favicons, compact UI marks, social thumbnails, slide page markers, and cases where brand context is already clear.
+  - Black symbol: use only for monochrome/one-color contexts.
+  - Dark-background symbol: use on dark/blue/navy/photo backgrounds only when the approved reversed/dark-background symbol exists.
+- **Layout fit**
+  - Match logo aspect ratio to the available space. Do not force a two-line or stacked logo into a horizontal nav; do not use a one-line logo where a formal stacked brand mark is required.
+  - Preserve clear space and minimum size. If the chosen variant becomes unreadable, choose a different approved lockup or redesign the layout area.
+  - If multiple approved variants are available, inspect the background and layout first, then select the variant. Never default to whichever file was easiest to load.
+- **Missing/uncertain asset rule**
+  - If the correct variant is not clearly available as SVG or transparent PNG, stop and ask for/export the correct approved asset. Do not substitute black, recolor, invert, crop, or place a white box behind another variant.
 
 Application protocol — no logo boxes:
 1. Prefer SVG (`벤처스퀘어_Logo.svg`) for web, slides exported from HTML/SVG-capable tools, vector artwork, and any reusable template.
@@ -74,9 +96,9 @@ Application protocol — no logo boxes:
 6. Image-generation workflow: instruct the model to leave a clean light background area, not a logo placeholder box. Add the approved SVG/transparent PNG after generation. Never let the image model draw, spell, or approximate the logo.
 
 Variant selection rules:
-- **White/light background**: use `벤처스퀘어_Logo.svg` or `official-logo-full-color-transparent.png` on the layout background.
-- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use an approved SVG/transparent PNG white/reversed logo asset if it exists. If no approved white/reversed asset is bundled, ask for it; do **not** create one by recoloring.
-- **Black-and-white / grayscale / low-color output**: use an approved SVG/transparent PNG black logo asset. If only JPG reference exists, request/export the approved transparent PNG or SVG before final use.
+- **White/light background**: use the approved full-color light-background SVG/transparent PNG variant appropriate to the language and lockup.
+- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use the approved color/dark-background or white/reversed SVG/transparent PNG variant appropriate to the language and lockup. If missing, ask for it; do **not** create one by recoloring.
+- **Black-and-white / grayscale / low-color output**: use an approved black/monochrome SVG/transparent PNG variant only for monochrome contexts. If only JPG reference exists, request/export the approved transparent PNG or SVG before final use.
 - **Photo or busy image background**: do not place the logo directly and do not add a tight white logo box. Use a designed plain section of the layout with the correct SVG/transparent PNG variant, or request the approved reversed asset.
 - **Small sizes**: prefer the symbol-only approved asset when the full wordmark would fall below the minimum readable size.
 
@@ -89,7 +111,7 @@ Hard rules:
 - Do **not** add shadows, outlines, glow, tilt, patterns, or watermark effects.
 - Do **not** use the logo as a decorative background or repeated motif.
 - Keep clear space around the logo at least 1/2 of the symbol width.
-- If the correct variant for the background is missing, ask for an approved asset instead of generating one.
+- If the correct variant for the background, language, lockup, or layout is missing, ask for an approved asset instead of generating, recoloring, substituting, or forcing another variant.
 
 ## PPT / slide pattern
 
@@ -137,7 +159,7 @@ Important: screenshots use an official SVG-derived transparent PNG logo pasted d
 
 Before finalizing a VentureSquare-branded artifact:
 
-1. Logo uses an approved SVG or transparent PNG with proportional scaling only; no JPG and no logo backing box.
+1. Logo variant matches background, color mode, language, lockup, and layout; uses approved SVG/transparent PNG only; no JPG and no logo backing box.
 2. Official colors are used; Mint is sparse.
 3. Pretendard/Noto Sans KR typography and Korean readability are preserved.
 4. Layout follows the appropriate PPT/web/document pattern.
