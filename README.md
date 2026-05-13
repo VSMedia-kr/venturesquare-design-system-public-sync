@@ -1,0 +1,10 @@
+# VentureSquare Design System
+
+벤처스퀘어 공식 디자인 시스템 공개 문서입니다.
+
+- Design guide: [VS_DESIGN_SYSTEM.md](./VS_DESIGN_SYSTEM.md)
+- Official logo assets: [`assets/venturesquare-logo/`](./assets/venturesquare-logo/)
+
+## Logo usage
+
+벤처스퀘어 로고는 고정 브랜드 자산입니다. 원본 비율을 유지해 사용해야 하며, 색상 변경·재구성·왜곡·효과 추가·크롭을 금지합니다.
