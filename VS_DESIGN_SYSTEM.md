@@ -67,6 +67,7 @@
 ### 2.3 로고 사용 규칙
 
 - **원본 우선 원칙**: 벤처스퀘어 로고는 디자인 요소가 아니라 고정 브랜드 자산입니다. 공식 원본 파일 또는 승인된 로고 이미지 파일을 그대로 사용하고, AI·CSS·도형·텍스트로 재구성하거나 유사하게 그려 넣지 않습니다.
+- **파일 형식 원칙**: 실제 적용에는 SVG 또는 배경 없는 투명 PNG만 사용합니다. JPG 로고는 배경/압축 아티팩트가 생기므로 최종 산출물·템플릿·웹 UI에 사용하지 않습니다.
 - **여백(Clear Space)**: 로고 주변에 심볼 폭의 최소 ½ 이상 여백 확보
 - **최소 크기**: 워드마크 포함 시 가로 25mm 이상, 디지털 화면에서 100px 이상
 - **금지 사항**:
@@ -462,11 +463,11 @@ PPT 회사소개서 템플릿은 다음 5가지 슬라이드 타입으로 구성
 
 공개용 디자인 시스템에는 슬라이드·웹사이트·문서 디자인 방향을 빠르게 이해할 수 있도록 GPT-image2로 생성한 가상 화면 캡처 예시를 포함합니다. 이 이미지는 실제 운영 자료가 아니라 공개 가능한 mock screenshot이며, 색상·여백·로고 배치·표/카드 밀도 참고용입니다.
 
-> 로고는 이미지 생성 모델이 재생성하지 않고, 승인된 공식 로고 자산을 후처리로 배치해야 합니다.
+> 로고는 이미지 생성 모델이 재생성하지 않고, 승인된 SVG 또는 배경 없는 투명 PNG 자산만 후처리로 배치해야 합니다.
 
 | 예시 | 파일 | 용도 |
 |---|---|---|
-| 발표 표지 | `assets/template-screenshots/slide-cover-template.png` | Brand Black 배경, Main Blue 하단 띠, 공식 로고 패널 |
+| 발표 표지 | `assets/template-screenshots/slide-cover-template.png` | Brand Black 배경, Main Blue 하단 띠, SVG/투명 PNG 로고 패널 |
 | 본문 슬라이드 | `assets/template-screenshots/slide-content-template.png` | Main Blue 헤더, White 캔버스, 표/다이어그램 |
 | 웹 랜딩 | `assets/template-screenshots/website-landing-template.png` | 좌측 정렬 에디토리얼 히어로, 대시보드 프리뷰 |
 | 리포트 문서 | `assets/template-screenshots/report-document-template.png` | KPI 카드, 표, 푸터가 있는 공개 보고서 스타일 |

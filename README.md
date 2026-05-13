@@ -18,9 +18,20 @@ Canonical public URL: https://github.com/mse-lang/venturesquare-design-system
 
 Internal VentureSquare design materials may be reflected here only after removing private, operational, or non-design information.
 
+
+## Logo asset rule
+
+Use VentureSquare logos only as SVG or transparent-background PNG. JPG logo files are intentionally excluded from final/public application because backgrounds and compression artifacts can be introduced.
+
+Approved current assets:
+
+- `assets/venturesquare-logo/벤처스퀘어_Logo.svg`
+- `assets/venturesquare-logo/official-logo-full-color-transparent.png`
+- `assets/venturesquare-logo/[벤처스퀘어]Logo.ai`
+
 ## Template screenshots
 
-These GPT-image2-generated public-safe mock screenshots show recommended layout direction. Official logo assets are added after generation and must not be redrawn by image models.
+These GPT-image2-generated public-safe mock screenshots show recommended layout direction. Official logo assets are added after generation using SVG or transparent-background PNG only; image models must not redraw logos.
 
 ![Presentation cover template](./assets/template-screenshots/slide-cover-template.png)
 

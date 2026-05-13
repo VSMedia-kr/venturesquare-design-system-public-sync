@@ -58,19 +58,17 @@ Avoid generic AI purple/blue gradients, neon glows, random decorative colors, an
 
 The VentureSquare logo is a fixed brand asset. It must not be recreated, approximated, or modified. Select the correct approved logo variant for the background and production context.
 
-Use only approved assets in `assets/venturesquare-logo/`:
+Use only approved logo assets in `assets/venturesquare-logo/` that are either SVG or transparent-background PNG.
 
-- `official-logo-full-color.jpg` — primary full-color lockup for white/light backgrounds. Use this by default on white, light gray, or very pale neutral backgrounds.
-- `official-logo-full-black.jpg` — monochrome black lockup for black-and-white printing, fax/scans, low-color documents, or when color output is not guaranteed. Use on white/light backgrounds only.
-- `official-logo-full-main-alt.jpg` — owner-supplied alternate full lockup. Use only when the layout specifically needs that approved alternate; do not treat it as a source for cropping or recoloring.
-- `official-symbol-main.jpg` — primary color symbol-only mark for compact spaces on white/light backgrounds. Use when the full wordmark would be too small, but the brand context is already clear.
-- `official-symbol-black.jpg` — monochrome symbol-only mark for black-and-white or one-color use on white/light backgrounds.
-- if available, vector originals such as `[벤처스퀘어]Logo.ai` and `벤처스퀘어_Logo.svg` — preferred for production artwork when exact rendering is required.
+- `벤처스퀘어_Logo.svg` — primary vector logo source for production artwork and web use. Prefer this wherever SVG is supported.
+- `official-logo-full-color-transparent.png` — transparent PNG rendering from the approved SVG for contexts where SVG cannot be embedded.
+- `[벤처스퀘어]Logo.ai` — vector original/archive source when exact production artwork is required.
+- `.jpg` logo files, if present as legacy references, are not approved for final placement because they include backgrounds or raster artifacts. Do not use them in templates, screenshots, web UI, or production output.
 
 Variant selection rules:
-- **White/light background**: use `official-logo-full-color.jpg`; use `official-symbol-main.jpg` only for compact UI/icon placement.
-- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use an approved white/reversed logo asset if it exists. If no approved white/reversed asset is bundled, ask for it; do **not** create one by recoloring.
-- **Black-and-white / grayscale / low-color output**: use `official-logo-full-black.jpg` or `official-symbol-black.jpg` on white/light backgrounds.
+- **White/light background**: use `벤처스퀘어_Logo.svg` or `official-logo-full-color-transparent.png` on the layout background.
+- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use an approved SVG/transparent PNG white/reversed logo asset if it exists. If no approved white/reversed asset is bundled, ask for it; do **not** create one by recoloring.
+- **Black-and-white / grayscale / low-color output**: use an approved SVG/transparent PNG black logo asset. If only JPG reference exists, request/export the approved transparent PNG or SVG before final use.
 - **Photo or busy image background**: do not place the logo directly. Put it on a solid brand-safe backing panel first: White for full-color/black variants, or Brand Black/Deep Navy only with an approved white/reversed variant.
 - **Small sizes**: prefer the symbol-only approved asset when the full wordmark would fall below the minimum readable size.
 
@@ -123,7 +121,7 @@ GPT-image2-generated virtual template screenshots are included under `assets/tem
 - Public website landing page: `assets/template-screenshots/website-landing-template.png`
 - Report/document page: `assets/template-screenshots/report-document-template.png`
 
-Important: screenshots use official logo assets pasted after layout generation. Do not ask image models to redraw or approximate the logo.
+Important: screenshots use an official SVG-derived transparent PNG logo pasted after layout generation. Do not ask image models to redraw or approximate the logo.
 
 ## Review checklist
 
