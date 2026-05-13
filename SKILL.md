@@ -116,7 +116,7 @@ For public reports and documents:
 
 ## Template screenshot examples
 
-Virtual template screenshots are included under `assets/template-screenshots/` as public-safe visual references. They are mockups, not production templates. Use them to understand layout density, palette balance, and logo placement rules.
+GPT-image2-generated virtual template screenshots are included under `assets/template-screenshots/` as public-safe visual references. They are mockups, not production templates. Use them to understand layout density, palette balance, and logo placement rules.
 
 - Presentation cover: `assets/template-screenshots/slide-cover-template.png`
 - Presentation content slide: `assets/template-screenshots/slide-content-template.png`

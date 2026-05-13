@@ -20,6 +20,8 @@ Internal VentureSquare design materials may be reflected here only after removin
 
 ## Template screenshots
 
+These GPT-image2-generated public-safe mock screenshots show recommended layout direction. Official logo assets are added after generation and must not be redrawn by image models.
+
 ![Presentation cover template](./assets/template-screenshots/slide-cover-template.png)
 
 ![Presentation content template](./assets/template-screenshots/slide-content-template.png)
