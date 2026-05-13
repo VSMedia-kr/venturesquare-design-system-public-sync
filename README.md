@@ -8,3 +8,9 @@
 ## Logo usage
 
 벤처스퀘어 로고는 고정 브랜드 자산입니다. 원본 비율을 유지해 사용해야 하며, 색상 변경·재구성·왜곡·효과 추가·크롭을 금지합니다.
+
+## Public repository
+
+Canonical public URL: https://github.com/mse-lang/venturesquare-design-system
+
+Internal VentureSquare design materials may be reflected here only after removing private, operational, or non-design information.
