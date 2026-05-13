@@ -17,3 +17,13 @@ Public AgentSkill for applying VentureSquare official brand/design rules.
 Canonical public URL: https://github.com/mse-lang/venturesquare-design-system
 
 Internal VentureSquare design materials may be reflected here only after removing private, operational, or non-design information.
+
+## Template screenshots
+
+![Presentation cover template](./assets/template-screenshots/slide-cover-template.png)
+
+![Presentation content template](./assets/template-screenshots/slide-content-template.png)
+
+![Website landing template](./assets/template-screenshots/website-landing-template.png)
+
+![Report document template](./assets/template-screenshots/report-document-template.png)
