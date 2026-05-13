@@ -467,7 +467,7 @@ PPT 회사소개서 템플릿은 다음 5가지 슬라이드 타입으로 구성
 
 | 예시 | 파일 | 용도 |
 |---|---|---|
-| 발표 표지 | `assets/template-screenshots/slide-cover-template.png` | Brand Black 배경, Main Blue 하단 띠, 밝은 배경 위 직접 배치한 SVG/투명 PNG 로고 |
-| 본문 슬라이드 | `assets/template-screenshots/slide-content-template.png` | Main Blue 헤더, White 캔버스, 표/다이어그램 |
-| 웹 랜딩 | `assets/template-screenshots/website-landing-template.png` | 좌측 정렬 에디토리얼 히어로, 대시보드 프리뷰 |
-| 리포트 문서 | `assets/template-screenshots/report-document-template.png` | KPI 카드, 표, 푸터가 있는 공개 보고서 스타일 |
+| 발표 표지 | `assets/template-screenshots/slide-cover-template.png` | 어두운 배경 위 English two-line white-dark 로고 직접 배치 |
+| 본문 슬라이드 | `assets/template-screenshots/slide-content-template.png` | 밝은 배경 위 Korean one-line color-light 로고, 표/다이어그램 |
+| 웹 랜딩 | `assets/template-screenshots/website-landing-template.png` | 밝은 nav 위 English one-line color-light 로고, 대시보드 프리뷰 |
+| 리포트 문서 | `assets/template-screenshots/report-document-template.png` | 밝은 문서 배경 위 Korean one-line color-light 로고, KPI/표/푸터 |

@@ -61,7 +61,7 @@ The VentureSquare logo is a fixed brand asset. It must not be recreated, approxi
 Use only approved logo assets that are either SVG or transparent-background PNG. VentureSquare may have multiple approved variants; select the correct one by background, color mode, language, and layout—not by convenience.
 
 - `벤처스퀘어_Logo.svg` — primary vector logo source for production artwork and web use. Prefer this wherever SVG is supported.
-- `official-logo-full-color-transparent.png` — transparent PNG rendering from the approved SVG for contexts where SVG cannot be embedded.
+- `assets/venturesquare-logo/variants/*.png` — exported transparent PNG variants named by language, lockup, color mode, and background context. Use these when SVG cannot be embedded.
 - `[벤처스퀘어]Logo.ai` — vector original/archive source when exact production artwork is required.
 - `.jpg` logo files, if present as legacy references, are not approved for final placement because they include backgrounds or raster artifacts. Do not use them in templates, screenshots, web UI, or production output.
 
@@ -96,9 +96,9 @@ Application protocol — no logo boxes:
 6. Image-generation workflow: instruct the model to leave a clean light background area, not a logo placeholder box. Add the approved SVG/transparent PNG after generation. Never let the image model draw, spell, or approximate the logo.
 
 Variant selection rules:
-- **White/light background**: use the approved full-color light-background SVG/transparent PNG variant appropriate to the language and lockup.
-- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use the approved color/dark-background or white/reversed SVG/transparent PNG variant appropriate to the language and lockup. If missing, ask for it; do **not** create one by recoloring.
-- **Black-and-white / grayscale / low-color output**: use an approved black/monochrome SVG/transparent PNG variant only for monochrome contexts. If only JPG reference exists, request/export the approved transparent PNG or SVG before final use.
+- **White/light background**: use the approved `*-color-light` SVG/transparent PNG variant appropriate to the language and lockup.
+- **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use the approved `*-white-dark` / reversed SVG/transparent PNG variant appropriate to the language and lockup. If missing, ask for it; do **not** create one by recoloring.
+- **Black-and-white / grayscale / low-color output**: use an approved `*-black-mono` SVG/transparent PNG variant only for monochrome contexts. If only JPG reference exists, request/export the approved transparent PNG or SVG before final use.
 - **Photo or busy image background**: do not place the logo directly and do not add a tight white logo box. Use a designed plain section of the layout with the correct SVG/transparent PNG variant, or request the approved reversed asset.
 - **Small sizes**: prefer the symbol-only approved asset when the full wordmark would fall below the minimum readable size.
 
@@ -153,7 +153,7 @@ GPT-image2-generated virtual template screenshots are included under `assets/tem
 - Public website landing page: `assets/template-screenshots/website-landing-template.png`
 - Report/document page: `assets/template-screenshots/report-document-template.png`
 
-Important: screenshots use an official SVG-derived transparent PNG logo pasted directly onto a naturally light background after layout generation. Do not add a logo backing box, and do not ask image models to redraw or approximate the logo.
+Important: screenshots use context-selected transparent PNG variants after layout generation: cover uses English two-line white-dark on a dark background; content/report use Korean one-line color-light; website uses English one-line color-light. Do not add a logo backing box, and do not ask image models to redraw or approximate the logo.
 
 ## Review checklist
 

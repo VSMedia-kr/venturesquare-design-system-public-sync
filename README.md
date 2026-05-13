@@ -25,9 +25,12 @@ Use VentureSquare logos only as SVG or transparent-background PNG. JPG logo file
 
 Approved current assets:
 
-- `assets/venturesquare-logo/벤처스퀘어_Logo.svg`
-- `assets/venturesquare-logo/official-logo-full-color-transparent.png`
-- `assets/venturesquare-logo/[벤처스퀘어]Logo.ai`
+- `assets/venturesquare-logo/[벤처스퀘어]Logo.ai` — original multi-variant source
+- `assets/venturesquare-logo/벤처스퀘어_Logo.svg` — vector source
+- `assets/venturesquare-logo/variants/*.png` — exported transparent PNG variants by context:
+  - English two-line / one-line: color-light, white-dark, black-mono
+  - Korean one-line / stacked: color-light, white-dark, black-mono
+  - Symbol only: color-light, white-dark, black-mono
 
 ## Template screenshots
 
