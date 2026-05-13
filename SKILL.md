@@ -65,14 +65,24 @@ Use only approved logo assets in `assets/venturesquare-logo/` that are either SV
 - `[벤처스퀘어]Logo.ai` — vector original/archive source when exact production artwork is required.
 - `.jpg` logo files, if present as legacy references, are not approved for final placement because they include backgrounds or raster artifacts. Do not use them in templates, screenshots, web UI, or production output.
 
+Application protocol — no logo boxes:
+1. Prefer SVG (`벤처스퀘어_Logo.svg`) for web, slides exported from HTML/SVG-capable tools, vector artwork, and any reusable template.
+2. Use transparent PNG only when SVG cannot be embedded. Before placing it, verify it has an alpha channel and transparent corners; if not, regenerate/export from SVG instead of using it.
+3. Place the logo directly on a compatible plain background. For the main/full-color logo, that means white, off-white, or very light neutral background. Do not draw a separate white rectangle/card/pill/panel behind the logo to compensate for a dark or busy background.
+4. If the surrounding design is dark, blue, navy, gradient, or photographic, use an approved white/reversed SVG or transparent PNG. If that asset is missing, change the layout to include a naturally light header/section for the main logo, or ask for the approved reversed asset.
+5. A broad page/slide section may be white as part of the layout, but a tight logo-only backing box is forbidden unless the user explicitly requests a co-branding lockup container.
+6. Image-generation workflow: instruct the model to leave a clean light background area, not a logo placeholder box. Add the approved SVG/transparent PNG after generation. Never let the image model draw, spell, or approximate the logo.
+
 Variant selection rules:
 - **White/light background**: use `벤처스퀘어_Logo.svg` or `official-logo-full-color-transparent.png` on the layout background.
 - **Dark background** such as Brand Black `#212121`, Deep Navy `#001E96`, Main Blue `#0032CD`, or dark photo overlays: use an approved SVG/transparent PNG white/reversed logo asset if it exists. If no approved white/reversed asset is bundled, ask for it; do **not** create one by recoloring.
 - **Black-and-white / grayscale / low-color output**: use an approved SVG/transparent PNG black logo asset. If only JPG reference exists, request/export the approved transparent PNG or SVG before final use.
-- **Photo or busy image background**: do not place the logo directly. Put it on a solid brand-safe backing panel first: White for full-color/black variants, or Brand Black/Deep Navy only with an approved white/reversed variant.
+- **Photo or busy image background**: do not place the logo directly and do not add a tight white logo box. Use a designed plain section of the layout with the correct SVG/transparent PNG variant, or request the approved reversed asset.
 - **Small sizes**: prefer the symbol-only approved asset when the full wordmark would fall below the minimum readable size.
 
 Hard rules:
+- Do **not** use JPG logo files for final application. Use SVG or transparent-background PNG only.
+- Do **not** add a white box, card, pill, panel, bounding rectangle, or halo behind the logo just to make it visible. Use the correct variant or a naturally compatible layout background.
 - Do **not** recolor, gradient-map, trace, redraw, crop, mask, or approximate the logo with text/CSS/vector shapes.
 - Do **not** distort aspect ratio. Scale proportionally only.
 - Do **not** alter internal whitespace, symbol-wordmark spacing, or the blue slash.
@@ -85,7 +95,7 @@ Hard rules:
 
 For VentureSquare presentations:
 
-- Cover: Brand Black `#212121` background with Main Blue `#0032CD` lower band; white logo on dark background.
+- Cover: Brand Black `#212121` and Main Blue `#0032CD` may be used for structure, but the main logo must sit directly on a naturally light area; use a white/reversed logo on dark areas only when an approved SVG/transparent PNG reversed asset is available.
 - Chapter divider: left photo or visual area plus Main Blue chapter index block; right Brand Black content area.
 - Content slide: White background with Main Blue header band, clear footer, two-digit page number.
 - Diagram/chart: White background; Main Blue/Deep Navy primary nodes; Light Gray secondary boxes; Mint used sparingly for highlights.
@@ -121,13 +131,13 @@ GPT-image2-generated virtual template screenshots are included under `assets/tem
 - Public website landing page: `assets/template-screenshots/website-landing-template.png`
 - Report/document page: `assets/template-screenshots/report-document-template.png`
 
-Important: screenshots use an official SVG-derived transparent PNG logo pasted directly onto a light background after layout generation, with no backing box. Do not ask image models to redraw or approximate the logo.
+Important: screenshots use an official SVG-derived transparent PNG logo pasted directly onto a naturally light background after layout generation. Do not add a logo backing box, and do not ask image models to redraw or approximate the logo.
 
 ## Review checklist
 
 Before finalizing a VentureSquare-branded artifact:
 
-1. Logo uses an approved original asset with proportional scaling only.
+1. Logo uses an approved SVG or transparent PNG with proportional scaling only; no JPG and no logo backing box.
 2. Official colors are used; Mint is sparse.
 3. Pretendard/Noto Sans KR typography and Korean readability are preserved.
 4. Layout follows the appropriate PPT/web/document pattern.
