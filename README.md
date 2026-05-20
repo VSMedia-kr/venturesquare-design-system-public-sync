@@ -14,7 +14,7 @@ Public AgentSkill for applying VentureSquare official brand/design rules.
 
 ## Public repository
 
-Canonical public URL: https://github.com/mse-lang/venturesquare-design-system
+Canonical public URL: https://github.com/VScommonBot/venturesquare-design-system
 
 Internal VentureSquare design materials may be reflected here only after removing private, operational, or non-design information.
 
