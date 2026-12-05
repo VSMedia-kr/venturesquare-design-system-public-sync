@@ -1,0 +1,173 @@
+/* 배색 JSON에서 생성됨. 직접 편집하지 마세요. */
+:root {
+  --vs-brand-mainBlue: #0032CD;
+  --vs-brand-deepNavy: #001E96;
+  --vs-brand-brandBlack: #212121;
+  --vs-brand-mint: #55FFF0;
+  --vs-status-success-color: #24613D;
+  --vs-status-success-background: #EDF7EF;
+  --vs-status-warning-color: #795000;
+  --vs-status-warning-background: #FFF7DB;
+  --vs-status-error-color: #A12735;
+  --vs-status-error-background: #FFF0F0;
+  --vs-status-info-color: #24558A;
+  --vs-status-info-background: #EDF4FF;
+  --vs-chart-1: #24558A;
+  --vs-chart-2: #24613D;
+  --vs-chart-3: #963F29;
+  --vs-chart-4: #743864;
+  --vs-chart-5: #12625F;
+  --vs-chart-6: #80500B;
+}
+[data-vs-palette="brand-blue"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F3F6FF;
+  --vs-primary: #0032CD;
+  --vs-accent: #DCE8FF;
+  --vs-focus: #0032CD;
+  --vs-darkBackground: #001E96;
+  --vs-darkAccent: #B7D4FF;
+  --vs-onDarkAccent: #001E96;
+  --vs-darkBorder: #B7D4FF;
+  --vs-darkFocus: #B7D4FF;
+}
+[data-vs-palette="forest"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F2F6F0;
+  --vs-primary: #24563D;
+  --vs-accent: #DCE9CA;
+  --vs-focus: #24563D;
+  --vs-darkBackground: #173B2C;
+  --vs-darkAccent: #C3DEA5;
+  --vs-onDarkAccent: #173B2C;
+  --vs-darkBorder: #C3DEA5;
+  --vs-darkFocus: #C3DEA5;
+}
+[data-vs-palette="terracotta"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #FCF3ED;
+  --vs-primary: #963F29;
+  --vs-accent: #F5D7B7;
+  --vs-focus: #963F29;
+  --vs-darkBackground: #44281F;
+  --vs-darkAccent: #FFC99F;
+  --vs-onDarkAccent: #44281F;
+  --vs-darkBorder: #FFC99F;
+  --vs-darkFocus: #FFC99F;
+}
+[data-vs-palette="plum"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F8F1F7;
+  --vs-primary: #743864;
+  --vs-accent: #EBD6E8;
+  --vs-focus: #743864;
+  --vs-darkBackground: #352337;
+  --vs-darkAccent: #EAC4E3;
+  --vs-onDarkAccent: #352337;
+  --vs-darkBorder: #EAC4E3;
+  --vs-darkFocus: #EAC4E3;
+}
+[data-vs-palette="ocean-teal"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #EFF8F7;
+  --vs-primary: #12625F;
+  --vs-accent: #C8E9E0;
+  --vs-focus: #12625F;
+  --vs-darkBackground: #123C3B;
+  --vs-darkAccent: #A7DDD2;
+  --vs-onDarkAccent: #123C3B;
+  --vs-darkBorder: #A7DDD2;
+  --vs-darkFocus: #A7DDD2;
+}
+[data-vs-palette="amber"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #FFF7E8;
+  --vs-primary: #80500B;
+  --vs-accent: #F8D78E;
+  --vs-focus: #80500B;
+  --vs-darkBackground: #3F301C;
+  --vs-darkAccent: #F3D087;
+  --vs-onDarkAccent: #3F301C;
+  --vs-darkBorder: #F3D087;
+  --vs-darkFocus: #F3D087;
+}
+[data-vs-palette="slate"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F2F4F6;
+  --vs-primary: #3F5367;
+  --vs-accent: #DCE2E8;
+  --vs-focus: #3F5367;
+  --vs-darkBackground: #242F3B;
+  --vs-darkAccent: #C3D4E4;
+  --vs-onDarkAccent: #242F3B;
+  --vs-darkBorder: #C3D4E4;
+  --vs-darkFocus: #C3D4E4;
+}
+[data-vs-palette="rose"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #FCF2F3;
+  --vs-primary: #943C53;
+  --vs-accent: #F1D6DC;
+  --vs-focus: #943C53;
+  --vs-darkBackground: #412731;
+  --vs-darkAccent: #F0C1D0;
+  --vs-onDarkAccent: #412731;
+  --vs-darkBorder: #F0C1D0;
+  --vs-darkFocus: #F0C1D0;
+}

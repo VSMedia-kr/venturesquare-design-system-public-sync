@@ -1,0 +1,203 @@
+<!-- 8종 배색을 동일 원고에 적용해 비교하는 오프라인 갤러리 원본. -->
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>벤처스퀘어 · 배색 라이브러리</title>
+<style>
+/* 배색 JSON에서 생성됨. 직접 편집하지 마세요. */
+:root {
+  --vs-brand-mainBlue: #0032CD;
+  --vs-brand-deepNavy: #001E96;
+  --vs-brand-brandBlack: #212121;
+  --vs-brand-mint: #55FFF0;
+  --vs-status-success-color: #24613D;
+  --vs-status-success-background: #EDF7EF;
+  --vs-status-warning-color: #795000;
+  --vs-status-warning-background: #FFF7DB;
+  --vs-status-error-color: #A12735;
+  --vs-status-error-background: #FFF0F0;
+  --vs-status-info-color: #24558A;
+  --vs-status-info-background: #EDF4FF;
+  --vs-chart-1: #24558A;
+  --vs-chart-2: #24613D;
+  --vs-chart-3: #963F29;
+  --vs-chart-4: #743864;
+  --vs-chart-5: #12625F;
+  --vs-chart-6: #80500B;
+}
+[data-vs-palette="brand-blue"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F3F6FF;
+  --vs-primary: #0032CD;
+  --vs-accent: #DCE8FF;
+  --vs-focus: #0032CD;
+  --vs-darkBackground: #001E96;
+  --vs-darkAccent: #B7D4FF;
+  --vs-onDarkAccent: #001E96;
+  --vs-darkBorder: #B7D4FF;
+  --vs-darkFocus: #B7D4FF;
+}
+[data-vs-palette="forest"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F2F6F0;
+  --vs-primary: #24563D;
+  --vs-accent: #DCE9CA;
+  --vs-focus: #24563D;
+  --vs-darkBackground: #173B2C;
+  --vs-darkAccent: #C3DEA5;
+  --vs-onDarkAccent: #173B2C;
+  --vs-darkBorder: #C3DEA5;
+  --vs-darkFocus: #C3DEA5;
+}
+[data-vs-palette="terracotta"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #FCF3ED;
+  --vs-primary: #963F29;
+  --vs-accent: #F5D7B7;
+  --vs-focus: #963F29;
+  --vs-darkBackground: #44281F;
+  --vs-darkAccent: #FFC99F;
+  --vs-onDarkAccent: #44281F;
+  --vs-darkBorder: #FFC99F;
+  --vs-darkFocus: #FFC99F;
+}
+[data-vs-palette="plum"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F8F1F7;
+  --vs-primary: #743864;
+  --vs-accent: #EBD6E8;
+  --vs-focus: #743864;
+  --vs-darkBackground: #352337;
+  --vs-darkAccent: #EAC4E3;
+  --vs-onDarkAccent: #352337;
+  --vs-darkBorder: #EAC4E3;
+  --vs-darkFocus: #EAC4E3;
+}
+[data-vs-palette="ocean-teal"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #EFF8F7;
+  --vs-primary: #12625F;
+  --vs-accent: #C8E9E0;
+  --vs-focus: #12625F;
+  --vs-darkBackground: #123C3B;
+  --vs-darkAccent: #A7DDD2;
+  --vs-onDarkAccent: #123C3B;
+  --vs-darkBorder: #A7DDD2;
+  --vs-darkFocus: #A7DDD2;
+}
+[data-vs-palette="amber"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #FFF7E8;
+  --vs-primary: #80500B;
+  --vs-accent: #F8D78E;
+  --vs-focus: #80500B;
+  --vs-darkBackground: #3F301C;
+  --vs-darkAccent: #F3D087;
+  --vs-onDarkAccent: #3F301C;
+  --vs-darkBorder: #F3D087;
+  --vs-darkFocus: #F3D087;
+}
+[data-vs-palette="slate"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #F2F4F6;
+  --vs-primary: #3F5367;
+  --vs-accent: #DCE2E8;
+  --vs-focus: #3F5367;
+  --vs-darkBackground: #242F3B;
+  --vs-darkAccent: #C3D4E4;
+  --vs-onDarkAccent: #242F3B;
+  --vs-darkBorder: #C3D4E4;
+  --vs-darkFocus: #C3D4E4;
+}
+[data-vs-palette="rose"] {
+  --vs-surface: #FFFFFF;
+  --vs-text: #212121;
+  --vs-textMuted: #555555;
+  --vs-onPrimary: #FFFFFF;
+  --vs-onAccent: #212121;
+  --vs-border: #727272;
+  --vs-darkText: #FFFFFF;
+  --vs-darkTextMuted: #E0E0E0;
+  --vs-background: #FCF2F3;
+  --vs-primary: #943C53;
+  --vs-accent: #F1D6DC;
+  --vs-focus: #943C53;
+  --vs-darkBackground: #412731;
+  --vs-darkAccent: #F0C1D0;
+  --vs-onDarkAccent: #412731;
+  --vs-darkBorder: #F0C1D0;
+  --vs-darkFocus: #F0C1D0;
+}
+
+*{box-sizing:border-box}body{margin:0;font-family:Pretendard,'Noto Sans KR',system-ui,sans-serif;color:#212121;background:#FAF9F6;font-size:16px;line-height:1.6}button{font:inherit;cursor:pointer}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}h1{font-size:clamp(32px,4.3vw,62px);letter-spacing:-.035em;max-width:880px}h2{font-size:30px}h3{font-size:23px}p{max-width:65ch;word-break:keep-all;overflow-wrap:break-word}header,main,footer{max-width:1328px;margin:auto;padding:32px 40px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #CCC;gap:24px}img.logo{width:176px;height:auto;display:block}header span{font-size:14px;color:#555}section{margin:40px 0 64px}.intro{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:end}.intro p{color:#555}.intro h1{margin:12px 0 20px}.label{font-size:14px;font-weight:600}.intro aside{border-top:2px solid #212121;padding-top:20px}.intro aside strong{display:block;margin-bottom:8px}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}.palette{background:var(--vs-background);color:var(--vs-text);text-align:left;border:1px solid var(--vs-border);padding:16px;border-radius:4px;display:flex;flex-direction:column;gap:8px;min-width:0}.palette strong{font-size:18px}.palette>span:not(.mini){font-size:14px}.mini{height:56px;display:flex;margin-bottom:8px}.swatch{flex:1}.palette[aria-pressed=true]{outline:3px solid var(--vs-primary);outline-offset:2px}.selection{font-weight:600;color:var(--vs-primary)}button:hover{box-shadow:0 3px 0 currentColor}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible{outline:3px dashed var(--vs-focus,#212121);outline-offset:4px}.sample{padding:36px;background:var(--vs-background);color:var(--vs-text);border:1px solid var(--vs-border)}.sample-heading{display:flex;justify-content:space-between;gap:24px;align-items:start;margin-bottom:28px}.sample-heading p{color:var(--vs-textMuted);margin-top:8px}.examples{display:grid;grid-template-columns:1.15fr 1fr;gap:24px}.cover{padding:36px;background:var(--vs-darkBackground);color:var(--vs-darkText);min-height:330px;display:flex;flex-direction:column;align-items:start;justify-content:space-between;gap:24px}.cover h3{font-size:36px;max-width:10em}.cover p{color:var(--vs-darkTextMuted)}.cover .signature{color:var(--vs-darkAccent);font-size:18px}.article{padding:28px;background:var(--vs-surface)}.article h3{color:var(--vs-primary);margin-bottom:20px}.article p{margin:12px 0}.caption{font-size:14px;color:var(--vs-textMuted)}.rule{height:6px;background:var(--vs-primary);margin:24px 0}.social{background:var(--vs-accent);color:var(--vs-onAccent);padding:28px;display:flex;flex-direction:column;gap:20px;justify-content:space-between}.social h3{font-size:32px;max-width:12em}.web{background:var(--vs-surface);padding:28px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.primary,.secondary{padding:10px 18px;min-height:44px;border-radius:3px}.primary{background:var(--vs-primary);color:var(--vs-onPrimary);border:1px solid var(--vs-primary)}.secondary{background:var(--vs-surface);color:var(--vs-text);border:1px solid var(--vs-border)}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}caption{text-align:left;margin-bottom:12px;font-weight:600}th,td{border-bottom:1px solid var(--vs-border);padding:10px 8px}th{background:var(--vs-accent);color:var(--vs-onAccent)}.states{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.status{padding:6px 10px;border:1px solid currentColor;font-size:14px}.chart{margin-top:28px;padding:28px;background:var(--vs-surface)}.chart h3{margin-bottom:8px}.bar-row{display:grid;grid-template-columns:95px 1fr 24px;gap:12px;align-items:center;margin:10px 0;font-size:14px}.bar{height:16px}.token-area{margin-top:28px}.tokens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--vs-border);border:1px solid var(--vs-border);margin-top:16px}.token{background:var(--vs-surface);padding:14px;min-width:0}.token strong,.token code{display:block;overflow-wrap:anywhere}.token i{display:block;height:24px;margin-bottom:8px;border:1px solid #727272}.token span{font-size:13px;color:var(--vs-textMuted)}code{font-size:13px}.help{padding-top:20px;border-top:1px solid #AAA;display:grid;grid-template-columns:1fr 1fr;gap:40px}.help h3{margin-bottom:16px}.help p{margin-bottom:12px}footer{font-size:14px;border-top:1px solid #CCC;color:#555}a{color:inherit;text-underline-offset:4px}#demo-message{min-height:26px;color:var(--vs-primary);font-weight:600}
+@media(max-width:700px){header,main,footer{padding:24px 20px}header{align-items:start;flex-direction:column;gap:12px}.intro,.examples,.help{grid-template-columns:1fr}.intro{gap:24px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.sample{padding:16px}.sample-heading{display:block}.sample-heading>span{display:block;margin-top:12px}.cover,.article,.web,.social,.chart{padding:24px}.cover h3{font-size:30px}.tokens{grid-template-columns:repeat(2,minmax(0,1fr))}.bar-row{grid-template-columns:78px 1fr 20px;gap:8px}.palette{padding:12px}.palette strong{font-size:16px}section{margin:32px 0 48px}}
+@media print{header,main,footer{max-width:none;padding:16px}.gallery{grid-template-columns:repeat(4,1fr)}button{box-shadow:none}.sample{break-before:page}.cover,.palette,.social{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<header><img class="logo" src="assets/venturesquare-logo/variants/korean-one-line-color-light.png" alt="벤처스퀘어"><span>디자인 시스템 / 레이아웃 배색 패키지</span></header>
+<main><section class="intro"><div><span class="label">브랜드는 그대로, 표현은 넓게.</span><h1>같은 이야기,<br>여덟 가지 색의 관점.</h1><p>로고와 공식 브랜드 4색은 바꾸지 않습니다. 콘텐츠의 온도와 매체에 맞춰 배경, 본문, 강조색을 하나의 패키지로 선택하세요.</p></div><aside><strong>색상을 고르면 아래 예시가 함께 바뀝니다.</strong><p>표지 · 본문 · 카드뉴스 · 웹 컴포넌트를 동일한 원고로 비교합니다. 모든 원고와 차트는 디자인 예시이며 실제 회사 실적이 아닙니다.</p></aside></section>
+<section aria-labelledby="gallery-title"><h2 id="gallery-title">배색 패키지</h2><div class="gallery"><button class="palette" data-vs-palette="brand-blue" data-pick="brand-blue" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#F3F6FF"></span><span class="swatch" style="background:#0032CD"></span><span class="swatch" style="background:#DCE8FF"></span><span class="swatch" style="background:#001E96"></span></span><strong>브랜드 블루</strong><span>공식 소개·제안</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="forest" data-pick="forest" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#F2F6F0"></span><span class="swatch" style="background:#24563D"></span><span class="swatch" style="background:#DCE9CA"></span><span class="swatch" style="background:#173B2C"></span></span><strong>포레스트 그린</strong><span>교육·지속가능성</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="terracotta" data-pick="terracotta" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#FCF3ED"></span><span class="swatch" style="background:#963F29"></span><span class="swatch" style="background:#F5D7B7"></span><span class="swatch" style="background:#44281F"></span></span><strong>테라코타</strong><span>인터뷰·지역·행사</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="plum" data-pick="plum" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#F8F1F7"></span><span class="swatch" style="background:#743864"></span><span class="swatch" style="background:#EBD6E8"></span><span class="swatch" style="background:#352337"></span></span><strong>딥 플럼</strong><span>문화·기획·인사이트</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="ocean-teal" data-pick="ocean-teal" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#EFF8F7"></span><span class="swatch" style="background:#12625F"></span><span class="swatch" style="background:#C8E9E0"></span><span class="swatch" style="background:#123C3B"></span></span><strong>오션 틸</strong><span>기술·리서치</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="amber" data-pick="amber" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#FFF7E8"></span><span class="swatch" style="background:#80500B"></span><span class="swatch" style="background:#F8D78E"></span><span class="swatch" style="background:#3F301C"></span></span><strong>웜 앰버</strong><span>워크숍·모집·안내</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="slate" data-pick="slate" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#F2F4F6"></span><span class="swatch" style="background:#3F5367"></span><span class="swatch" style="background:#DCE2E8"></span><span class="swatch" style="background:#242F3B"></span></span><strong>에디토리얼 슬레이트</strong><span>보고서·정책·데이터</span><span class="selection">선택하기</span></button><button class="palette" data-vs-palette="rose" data-pick="rose" aria-pressed="false"><span class="mini"><span class="swatch" style="background:#FCF2F3"></span><span class="swatch" style="background:#943C53"></span><span class="swatch" style="background:#F1D6DC"></span><span class="swatch" style="background:#412731"></span></span><strong>더스티 로즈</strong><span>커뮤니티·대화</span><span class="selection">선택하기</span></button></div></section>
+<section id="sample" class="sample" data-vs-palette="brand-blue" aria-labelledby="selected-name"><div class="sample-heading"><div><h2 id="selected-name"></h2><p id="selected-use"></p></div><span class="label">동일 원고 · 디자인 예시</span></div>
+<div class="examples"><article class="cover"><img class="logo" src="assets/venturesquare-logo/variants/korean-one-line-white-dark.png" alt="벤처스퀘어"><div><p>발표 표지 / 디자인 예시</p><h3>연결에서 시작하는<br>다음 이야기</h3></div><span class="signature">Connect, Build, Grow</span></article><article class="article"><span class="caption">본문·보고서 / 디자인 예시</span><div class="rule"></div><h3>좋은 질문이<br>새로운 연결을 만듭니다.</h3><p>서로 다른 경험을 나누고, 함께 살펴볼 질문을 모읍니다. 기록은 다음 대화를 위한 출발점이 됩니다.</p><p class="caption">의미 있는 캡션도 충분한 대비로 읽히게 합니다.</p></article><article class="social"><span>카드뉴스 / 디자인 예시</span><h3>연결에서 시작하는<br>다음 이야기</h3><p>경험을 나누고 질문을 모으는 시간.</p><span>대화 → 기록 → 다음 연결</span></article><article class="web"><h3>대화를 준비하는 방법</h3><p class="caption">웹 / 실제 저장·신청이 없는 버튼 동작 예시</p><div class="actions"><button class="primary" id="demo-action" type="button">강조 버튼 체험</button><button class="secondary" id="demo-reset" type="button">체험 초기화</button></div><p id="demo-message" role="status">버튼을 누르면 확인 문구를 표시합니다.</p><div class="table-wrap"><table><caption>본문 표 / 디자인 예시</caption><thead><tr><th scope="col">단계</th><th scope="col">살펴볼 내용</th></tr></thead><tbody><tr><td>대화</td><td>어떤 경험을 나눌까요?</td></tr><tr><td>기록</td><td>다음 질문을 남겨요.</td></tr></tbody></table></div><div class="states" id="states" aria-label="독립적인 의미 상태"></div><p class="caption">상태는 선택한 배색과 독립적입니다. 색 외에 기호와 라벨로 구분합니다.</p></article></div>
+<div class="chart"><h3>여섯 색의 편집 흐름</h3><p id="chart-note" class="caption"></p><div id="chart" role="img" aria-label="디자인 예시 차트. 리서치 6, 기획 5, 인터뷰 4, 편집 3, 검수 2, 발행 1. 회사 실적 아님."></div></div>
+<div class="token-area"><h3>HEX와 역할</h3><p class="caption">아래 값은 선택한 패키지의 실제 semantic token입니다. 어두운 표지는 dark 토큰을 사용합니다.</p><div id="tokens" class="tokens"></div></div></section>
+<section class="help"><div><h3>한 패키지로 일관되게</h3><p>밝은 바탕 60% · 흰 표면 20% · 주 강조 15% · 보조 강조 5%를 시작점으로 삼으세요. 어두운 표지는 darkBackground를 넓게 쓰고 darkText와 darkAccent를 짝지으세요.</p><p>덱은 표지와 챕터, 웹은 버튼과 선택, 카드뉴스는 큰 면과 제목, 보고서는 헤딩과 표에 같은 역할을 적용합니다.</p></div><div><h3>넓어진 배색, 고정된 기준</h3><p>색상 패키지는 새로운 로고색이 아닙니다. 로고 재색칠·필터·반전·뒤 박스를 금지합니다. TIPS 마젠타는 파트너 로고에서만 사용합니다.</p><p><a href="COLOR_PACKAGES.md">배색 가이드</a> · <a href="tokens/color-packages.json">JSON 정본</a> · <a href="tokens/color-packages.css">CSS 토큰</a></p></div></section></main><footer>VentureSquare · 공식 로고 원본과 브랜드 4색은 유지됩니다. 외부 폰트·스크립트 요청 없이 로컬에서 열 수 있습니다.</footer>
+<script>
+// JSON 정본의 배색을 선택한 예시와 접근성 상태에 적용한다.
+const DATA = {"schemaVersion": 1, "brand": {"mainBlue": "#0032CD", "deepNavy": "#001E96", "brandBlack": "#212121", "mint": "#55FFF0"}, "shared": {"surface": "#FFFFFF", "text": "#212121", "textMuted": "#555555", "onPrimary": "#FFFFFF", "onAccent": "#212121", "border": "#727272", "darkText": "#FFFFFF", "darkTextMuted": "#E0E0E0"}, "packages": [{"slug": "brand-blue", "name": "브랜드 블루", "use": "공식 소개·제안", "mood": "정확하고 선명한 기준", "allocation": [60, 20, 15, 5], "tokens": {"background": "#F3F6FF", "primary": "#0032CD", "accent": "#DCE8FF", "focus": "#0032CD", "darkBackground": "#001E96", "darkAccent": "#B7D4FF", "onDarkAccent": "#001E96", "darkBorder": "#B7D4FF", "darkFocus": "#B7D4FF"}}, {"slug": "forest", "name": "포레스트 그린", "use": "교육·지속가능성", "mood": "차분하게 쌓이는 신뢰", "allocation": [60, 20, 15, 5], "tokens": {"background": "#F2F6F0", "primary": "#24563D", "accent": "#DCE9CA", "focus": "#24563D", "darkBackground": "#173B2C", "darkAccent": "#C3DEA5", "onDarkAccent": "#173B2C", "darkBorder": "#C3DEA5", "darkFocus": "#C3DEA5"}}, {"slug": "terracotta", "name": "테라코타", "use": "인터뷰·지역·행사", "mood": "사람의 온도를 담는 편집", "allocation": [60, 20, 15, 5], "tokens": {"background": "#FCF3ED", "primary": "#963F29", "accent": "#F5D7B7", "focus": "#963F29", "darkBackground": "#44281F", "darkAccent": "#FFC99F", "onDarkAccent": "#44281F", "darkBorder": "#FFC99F", "darkFocus": "#FFC99F"}}, {"slug": "plum", "name": "딥 플럼", "use": "문화·기획·인사이트", "mood": "깊이 있는 관점", "allocation": [60, 20, 15, 5], "tokens": {"background": "#F8F1F7", "primary": "#743864", "accent": "#EBD6E8", "focus": "#743864", "darkBackground": "#352337", "darkAccent": "#EAC4E3", "onDarkAccent": "#352337", "darkBorder": "#EAC4E3", "darkFocus": "#EAC4E3"}}, {"slug": "ocean-teal", "name": "오션 틸", "use": "기술·리서치", "mood": "정보를 연결하는 흐름", "allocation": [60, 20, 15, 5], "tokens": {"background": "#EFF8F7", "primary": "#12625F", "accent": "#C8E9E0", "focus": "#12625F", "darkBackground": "#123C3B", "darkAccent": "#A7DDD2", "onDarkAccent": "#123C3B", "darkBorder": "#A7DDD2", "darkFocus": "#A7DDD2"}}, {"slug": "amber", "name": "웜 앰버", "use": "워크숍·모집·안내", "mood": "따뜻하고 또렷한 초대", "allocation": [60, 20, 15, 5], "tokens": {"background": "#FFF7E8", "primary": "#80500B", "accent": "#F8D78E", "focus": "#80500B", "darkBackground": "#3F301C", "darkAccent": "#F3D087", "onDarkAccent": "#3F301C", "darkBorder": "#F3D087", "darkFocus": "#F3D087"}}, {"slug": "slate", "name": "에디토리얼 슬레이트", "use": "보고서·정책·데이터", "mood": "내용을 앞세운 정돈", "allocation": [60, 20, 15, 5], "tokens": {"background": "#F2F4F6", "primary": "#3F5367", "accent": "#DCE2E8", "focus": "#3F5367", "darkBackground": "#242F3B", "darkAccent": "#C3D4E4", "onDarkAccent": "#242F3B", "darkBorder": "#C3D4E4", "darkFocus": "#C3D4E4"}}, {"slug": "rose", "name": "더스티 로즈", "use": "커뮤니티·대화", "mood": "부드럽되 흐리지 않은 목소리", "allocation": [60, 20, 15, 5], "tokens": {"background": "#FCF2F3", "primary": "#943C53", "accent": "#F1D6DC", "focus": "#943C53", "darkBackground": "#412731", "darkAccent": "#F0C1D0", "onDarkAccent": "#412731", "darkBorder": "#F0C1D0", "darkFocus": "#F0C1D0"}}], "status": {"success": {"color": "#24613D", "background": "#EDF7EF", "label": "완료", "marker": "✓"}, "warning": {"color": "#795000", "background": "#FFF7DB", "label": "확인 필요", "marker": "△"}, "error": {"color": "#A12735", "background": "#FFF0F0", "label": "오류", "marker": "×"}, "info": {"color": "#24558A", "background": "#EDF4FF", "label": "안내", "marker": "i"}}, "chart": {"colors": ["#24558A", "#24613D", "#963F29", "#743864", "#12625F", "#80500B"], "labels": ["리서치", "기획", "인터뷰", "편집", "검수", "발행"], "markers": ["●", "■", "▲", "◆", "＋", "×"], "values": [6, 5, 4, 3, 2, 1], "note": "디자인 예시 · 편집 흐름별 가상 작업 수 (회사 실적 아님)"}};
+const sample=document.getElementById('sample');
+const roles={background:'밝은 바탕',surface:'본문 표면',text:'본문 글자',textMuted:'캡션·보조 글자',primary:'주 강조·버튼',onPrimary:'버튼 글자',accent:'보조 강조 면',onAccent:'보조 면 글자',border:'입력·표 경계',focus:'밝은 면 포커스',darkBackground:'어두운 섹션 바탕',darkText:'어두운 면 글자',darkTextMuted:'어두운 면 캡션',darkAccent:'어두운 면 강조',onDarkAccent:'다크 강조 위 글자',darkBorder:'어두운 면 경계',darkFocus:'어두운 면 포커스'};
+function select(slug){const p=DATA.packages.find(p=>p.slug===slug);sample.dataset.vsPalette=slug;document.getElementById('selected-name').textContent=p.name;document.getElementById('selected-use').textContent=p.use+' · '+p.mood;document.querySelectorAll('[data-pick]').forEach(b=>{const active=b.dataset.pick===slug;b.setAttribute('aria-pressed',String(active));b.querySelector('.selection').textContent=active?'✓ 선택됨':'선택하기';});const t={...DATA.shared,...p.tokens};document.getElementById('tokens').replaceChildren(...Object.entries(t).map(([k,v])=>{const d=document.createElement('div');d.className='token';const sw=document.createElement('i');sw.style.background=v;const key=document.createElement('strong');key.textContent=k;const code=document.createElement('code');code.textContent=v;const label=document.createElement('span');label.textContent=roles[k];d.append(sw,key,code,label);return d;}));}
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>select(b.dataset.pick)));
+for(const s of Object.values(DATA.status)){const span=document.createElement('span');span.className='status';span.style.color=s.color;span.style.background=s.background;span.textContent=s.marker+' '+s.label;document.getElementById('states').append(span);}
+document.getElementById('chart-note').textContent=DATA.chart.note;
+DATA.chart.labels.forEach((label,i)=>{const row=document.createElement('div');row.className='bar-row';const name=document.createElement('span');name.textContent=DATA.chart.markers[i]+' '+label;const track=document.createElement('div');const bar=document.createElement('div');bar.className='bar';bar.style.background=DATA.chart.colors[i];bar.style.width=String(DATA.chart.values[i]/6*100)+'%';track.append(bar);const value=document.createElement('span');value.textContent=DATA.chart.values[i];row.append(name,track,value);document.getElementById('chart').append(row);});
+document.getElementById('demo-action').addEventListener('click',()=>{document.getElementById('demo-message').textContent='확인했습니다. 디자인 체험이며 저장되지는 않습니다.';});
+document.getElementById('demo-reset').addEventListener('click',()=>{document.getElementById('demo-message').textContent='버튼을 누르면 확인 문구를 표시합니다.';});select('brand-blue');
+</script></body></html>

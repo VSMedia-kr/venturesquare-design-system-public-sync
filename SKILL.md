@@ -19,6 +19,8 @@ Do **not** use this skill for internal operations, credentials, private memos, H
 
 Read `VS_DESIGN_SYSTEM.md` when you need detailed brand rules, PPT template structure, HWP/document patterns, color ratios, or typography scale.
 
+For optional layout palettes, also read [COLOR_PACKAGES.md](./COLOR_PACKAGES.md) and use `tokens/color-packages.json` / generated CSS. This extension is scoped to the user-selected `VSMedia-kr/venturesquare-design-system-public-sync` repository; the historical repository reference below is not reassigned.
+
 Public repository:
 `https://github.com/mse-lang/venturesquare-design-system`
 
@@ -31,7 +33,7 @@ Public repository:
 
 ## Color tokens
 
-Use the official palette first:
+The four brand colors below remain fixed for identity and logos. Layouts may instead select one of the eight semantic packages; these do not recolor the brand assets. The blue rules and slide/web/report examples below describe the classic default only, not mandatory color choices for every package.
 
 - Main Blue: `#0032CD` — primary accent, logo slash, headers, key messages
 - Deep Navy: `#001E96` — dark primary backgrounds and serious emphasis
@@ -40,7 +42,7 @@ Use the official palette first:
 - White: `#FFFFFF` — primary canvas
 - Light Gray: `#F2F2F2` — table headers, disabled boxes, section separation
 - Border Gray: `#D9D9D9` — borders and dividers
-- Mid Gray: `#7F7F7F` — captions, footer, secondary text
+- Mid Gray: `#7F7F7F` — nonessential decoration only; fails 4.5:1 small text on white. Use a package's tested `textMuted` for captions and footers.
 
 Avoid generic AI purple/blue gradients, neon glows, random decorative colors, and pure black `#000`.
 
@@ -115,7 +117,7 @@ Hard rules:
 
 ## PPT / slide pattern
 
-For VentureSquare presentations:
+Classic blue default for VentureSquare presentations (other packages substitute semantic primary/accent/dark roles, never logo colors):
 
 - Cover: Brand Black `#212121` and Main Blue `#0032CD` may be used for structure, but the main logo must sit directly on a naturally light area; use a white/reversed logo on dark areas only when an approved SVG/transparent PNG reversed asset is available.
 - Chapter divider: left photo or visual area plus Main Blue chapter index block; right Brand Black content area.
@@ -130,7 +132,7 @@ Prefer tables, diagrams, process boxes, and clear sectioning over generic SaaS c
 For public web pages:
 
 - Prefer editorial left-aligned layout over generic centered hero.
-- Use one primary accent: Main Blue. Mint is a sparse highlight, not a background theme.
+- Use one selected package primary accent; Main Blue is the classic default. Mint remains a sparse brand highlight, not a compulsory background theme.
 - Keep Korean text readable: balanced line breaks, sane max-width, sufficient contrast.
 - Include visible focus states, hover/active states, loading/empty/error states where applicable.
 - Do not use decorative motion that harms readability or performance.
@@ -139,9 +141,9 @@ For public web pages:
 
 For public reports and documents:
 
-- White canvas, Brand Black body text, Main Blue headings or section bars.
+- Classic default: White canvas, Brand Black body text, Main Blue headings or section bars. An extended package may use its background/text/primary roles instead.
 - Tables: Light Gray header, Border Gray grid, Brand Black cell text.
-- Footers: Mid Gray, page number, document title.
+- Footers: tested package textMuted, page number, document title; never assume legacy Mid Gray is accessible at small sizes.
 - Keep public-safe copy; exclude private operations, internal systems, credentials, personal data, or unreleased business details.
 
 ## Template screenshot examples
@@ -160,7 +162,7 @@ Important: screenshots use context-selected transparent PNG variants after layou
 Before finalizing a VentureSquare-branded artifact:
 
 1. Logo variant matches background, color mode, language, lockup, and layout; uses approved SVG/transparent PNG only; no JPG and no logo backing box.
-2. Official colors are used; Mint is sparse.
+2. Fixed brand colors/logo assets are unchanged; layout uses one documented package or the classic default. Mint is sparse. Partner TIPS magenta is not a layout accent. Verify text/action labels ≥4.5:1 and focus/interactive boundaries ≥3:1; status and charts also need labels/markers.
 3. Pretendard/Noto Sans KR typography and Korean readability are preserved.
 4. Layout follows the appropriate PPT/web/document pattern.
 5. No fake placeholder data, generic SaaS clichés, or internal/private information appears.

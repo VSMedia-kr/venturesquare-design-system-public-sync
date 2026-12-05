@@ -6,6 +6,8 @@ Public AgentSkill for applying VentureSquare official brand/design rules.
 
 - AgentSkill: [SKILL.md](./SKILL.md)
 - Design guide: [VS_DESIGN_SYSTEM.md](./VS_DESIGN_SYSTEM.md)
+- Layout color packages: [8종 배색 사용 가이드](./COLOR_PACKAGES.md) · [로컬 인터랙티브 갤러리](./color-packages.html)
+- Reusable tokens: [JSON source](./tokens/color-packages.json) · [generated CSS](./tokens/color-packages.css)
 - Official logo assets: [`assets/venturesquare-logo/`](./assets/venturesquare-logo/)
 
 ## Logo usage
@@ -15,6 +17,14 @@ Public AgentSkill for applying VentureSquare official brand/design rules.
 ## Public repository
 
 Canonical public URL: https://github.com/VScommonBot/venturesquare-design-system
+
+This extension applies to the user-selected `VSMedia-kr/venturesquare-design-system-public-sync` repository. Historical upstream links here and in SKILL.md are retained as references, not reassigned by this update.
+
+## Extended layout palettes
+
+The four official brand colors and all logo assets remain fixed. Eight optional semantic layout packages let slides, web pages, editorial cards, and reports use green, terracotta, plum, teal, amber, slate, or rose instead of always blue. These are not new official logo colors. Existing blue templates are the **classic default**, not a restriction on the packages. See [COLOR_PACKAGES.md](./COLOR_PACKAGES.md) for role pairings, dark sections, accessibility, status/chart colors, and misuse rules.
+
+Open `color-packages.html` directly from a local clone; no server, package install, or network is needed. Change `tokens/color-packages.json`, then run `python3 scripts/build_color_packages.py`. Verify with `python3 scripts/build_color_packages.py --check` and `python3 -m unittest discover -s tests -v`.
 
 Internal VentureSquare design materials may be reflected here only after removing private, operational, or non-design information.
 
