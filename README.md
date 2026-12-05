@@ -7,6 +7,7 @@ Public AgentSkill for applying VentureSquare official brand/design rules.
 - AgentSkill: [SKILL.md](./SKILL.md)
 - Design guide: [VS_DESIGN_SYSTEM.md](./VS_DESIGN_SYSTEM.md)
 - Layout color packages: [8종 배색 사용 가이드](./COLOR_PACKAGES.md) · [로컬 인터랙티브 갤러리](./color-packages.html)
+- Astryx component variations: [4종 구성·버튼·박스·배너 가이드](./ASTRYX_VARIATIONS.md) · [실제 오프라인 앱](./astryx-variations.html) · [React example](./examples/astryx/README.md)
 - Reusable tokens: [JSON source](./tokens/color-packages.json) · [generated CSS](./tokens/color-packages.css)
 - Official logo assets: [`assets/venturesquare-logo/`](./assets/venturesquare-logo/)
 

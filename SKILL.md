@@ -24,6 +24,10 @@ For optional layout palettes, also read [COLOR_PACKAGES.md](./COLOR_PACKAGES.md)
 Public repository:
 `https://github.com/mse-lang/venturesquare-design-system`
 
+## Astryx component variations
+
+For web layout/button/card/banner variations, read [ASTRYX_VARIATIONS.md](./ASTRYX_VARIATIONS.md) and use the real [React/Astryx example](./examples/astryx/README.md), pinned to Astryx 0.7.19. Choose one of four structural recipes independently of the eight palette packages (32 combinations). Use CLI build/template/component docs, real Astryx components, and supported Theme/defineTheme token and component overrides; do not label CSS-only imitations as Astryx or invent shape props. Preserve existing service shells and adopt components incrementally. The [standalone HTML](./astryx-variations.html) is an actual CLI-exported React app, not a mock screenshot. Keep status semantics and logo bytes fixed.
+
 ## Official identity
 
 - Brand: VentureSquare / 벤처스퀘어

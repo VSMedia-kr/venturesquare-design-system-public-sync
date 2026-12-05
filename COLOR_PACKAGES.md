@@ -4,6 +4,8 @@
 
 [실제 갤러리](./color-packages.html) · [JSON 정본](./tokens/color-packages.json) · [생성 CSS](./tokens/color-packages.css) · [기본 가이드](./VS_DESIGN_SYSTEM.md)
 
+배색은 독립 축입니다. 구성·버튼·박스·배너는 [실제 Astryx 4가지 레시피](./ASTRYX_VARIATIONS.md)와 조합해 32가지로 비교할 수 있습니다. [오프라인 React 앱](./astryx-variations.html) / [예제 실행 방법](./examples/astryx/README.md). 아래의 간단한 HTML/CSS 코드는 배색 역할 설명용이며 Astryx 컴포넌트 구현을 대신하지 않습니다.
+
 ## 선택과 조합
 
 | 패키지 / slug | 추천 용도·인상 | primary / accent | 어두운 섹션 background / accent | 매체에 적용하는 예 |

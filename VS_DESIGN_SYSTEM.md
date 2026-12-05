@@ -9,6 +9,10 @@
 
 ---
 
+## 웹 구성 확장 — Astryx
+
+색상 선택과 별개로 [Astryx 구성 배리에이션](./ASTRYX_VARIATIONS.md)의 4가지 레시피를 사용합니다. 실제 Meta Astryx 0.7.19 Button/Card/Section/Banner/Grid/Stack과 지원 Theme API로 구성·버튼 모양·박스·배너를 바꾸며 8배색 × 4구성을 조합합니다. [실행 예제](./examples/astryx/README.md)와 [오프라인 앱](./astryx-variations.html)을 참고하세요. 기존 루트/서비스를 전체 framework로 전환하는 지침이 아니며, 고정 브랜드색·로고·상태 의미는 변경하지 않습니다.
+
 ## 1. 브랜드 아이덴티티
 
 ### 1.1 브랜드 핵심 가치 (3 Pillars)
